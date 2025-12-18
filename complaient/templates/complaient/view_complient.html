@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+<form>
+	<center>
+		<h1>VIEW COMPLAINTS</h1>
+		<table border="5">
+			<tr>
+				<th>User</th>
+				<th>Comlaint</th>
+				<th>Reply</th>
+				<th>Date</th>
+				<th>Time</th>
+			</tr>
+            {% for i in ok %}
+			<tr>
+				<td>{{ i.child_id }}</td>
+				<td>{{ i.child_name }}</td>
+				<td>{{ i.dob }}</td>
+				<td>{{ i.age }}</td>
+				<td>{{ i.gender }}</td>
+                <td>{{ i.blood_group }}</td>
+                <td>{{ i.weight }}</td>
+                <td>{{ i.address }}</td>
+                <td>{{ i.birth_certificate }}</td>
+                <td>{{ i.parent_details }}</td>
+                <td>{{ contact }}</td>
+            </tr>
+            {% endfor %}
+			
+		</table>
+	</center>
+</form>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+<form>
+	<center>
+		<h1>BLOOD DETAILS</h1>
+		<table border="5">
+			<tr>
+				<th>Blood Group</th>
+				<th>Name</th>
+				<th>Age</th>
+				<th>Address</th>
+				<th>contact</th>
+
+			</tr>
+            {% for i in ok %}
+			<tr>
+				<td>{{ i.blood_group }}</td>
+				<td>{{ i.name }}</td>
+				<td>{{ i.age }}</td>
+				<td>{{ i.address }}</td>
+				<td>{{ i.contact }}</td>
+			</tr>
+            {% endfor %}
+		</table>
+	</center>
+</form>
+
+</body>
+</html>
